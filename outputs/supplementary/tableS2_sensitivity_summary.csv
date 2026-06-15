@@ -1,0 +1,8 @@
+scenario,BRCA_5y_pct,nonBRCA_5y_pct,diff_pp
+Primary (incident cohort),4.61,1.98,2.63
+SA2 core subset,4.61,2.84,1.78
+SA4 >=1 star at entry,4.25,1.81,2.44
+SA5 non-BRCA only (5y any),1.98,,
+SA1 prevalent cohort (from 2015),10.6,3.21,7.38
+SA3 conflicting as competing event,4.61,1.98,2.63
+SA7 quarterly,run 01b+02b first,,

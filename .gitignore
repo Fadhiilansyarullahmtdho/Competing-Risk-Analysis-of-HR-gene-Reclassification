@@ -1,0 +1,27 @@
+# ── Data mentah ClinVar (besar; >100MB/berkas melebihi batas GitHub) ────────────
+# Regenerasi via scripts/01_download_clinvar.sh, atau ambil dari arsip Zenodo.
+data/vs_*.tsv
+data/*quarterly*.tsv
+data/_tmp*
+
+# ── Arsip redundan / berkas OS ──────────────────────────────────────────────────
+outputs.zip
+__MACOSX/
+.DS_Store
+**/.DS_Store
+
+# ── Cache Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ── R ───────────────────────────────────────────────────────────────────────────
+.Rhistory
+.RData
+.Rproj.user/
+
+# ── Data eksternal yang dipasok pengguna (validitas konvergen) ──────────────────
+external/*.csv
+external/*.tsv

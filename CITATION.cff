@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Competing Risk Analysis of HR-gene Reclassification"
+authors:
+  - family-names: "Murtadho"
+    given-names: "Fadhiil Ansyarullah"
+    affiliation: "Faculty of Medicine, Hasanuddin University, Makassar, Indonesia"
+    orcid: "https://orcid.org/0009-0003-7191-2613"
+type: software
+version: "v1.0.0"
+date-released: "2026-06-16"
+license: MIT
+repository-code: "https://github.com/Fadhiilansyarullahmtdho/Competing-Risk-Analysis-of-HR-gene-Reclassification"
+keywords:
+  - ClinVar
+  - variant of uncertain significance
+  - homologous recombination repair
+  - PARP inhibitor
+  - competing risks
+preferred-citation:
+  type: article
+  title: "Diagnostic Latency of Variants of Uncertain Significance in Homologous-Recombination Repair Genes"
+  authors:
+    - family-names: "Murtadho"
+      given-names: "Fadhiil Ansyarullah"
+      affiliation: "Faculty of Medicine, Hasanuddin University, Makassar, Indonesia"
+  journal: "JCO Precision Oncology"
+  year: 2026
+  doi: "[article DOI once published]"
